@@ -1,0 +1,19 @@
+{
+  "name": "Menu Estuqueras",
+  "short_name": "Estuqueras",
+  "description": "Planificador semanal de comidas y cenas con recetas e ingredientes.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f1e7",
+  "theme_color": "#b85c38",
+  "lang": "es-ES",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTAiIGZpbGw9IiNiODVjMzgiLz48dGV4dCB4PSI1MCUiIHk9IjUyJSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2MCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmFmNCI+TTwvdGV4dD48L3N2Zz4=",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
